@@ -145,6 +145,7 @@ def head(page):
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="color-scheme" content="only light">
     <title>{page['title']}</title>
     <meta name="description" content="{page['desc']}">
     <link rel="canonical" href="{SITE}/{page['slug']}">
