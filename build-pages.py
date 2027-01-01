@@ -255,7 +255,7 @@ def footer(active=""):
         </div>
         <div class="socials">{socs}</div>
         <div class="footer-bottom">
-            &copy; <span id="year">2026</span> <a href="index.html">{BIZ['name']}</a>. All rights reserved.
+            &copy; <span id="year">2027</span> <a href="index.html">{BIZ['name']}</a>. All rights reserved.
             Maintained by <a href="https://webeaze.io" rel="noopener">WebEaze</a>.
         </div>
     </div>
